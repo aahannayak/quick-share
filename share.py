@@ -140,6 +140,9 @@ def bingo():
 def indexPage():
     return render_template('index.html')
 
+@app.route("/wormhole", methods=['GET'])
+def indexPage():
+    return render_template('search-engine.html')
 
 if __name__ == "__main__":
     cleanup_thread = threading.Thread(target=cleanup_expired_codes, daemon=True)
